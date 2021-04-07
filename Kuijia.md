@@ -19,5 +19,9 @@
  | ![KuijiaBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Kuijia/KuijiaBody.png) | ![Wyvern](https://static.wikia.nocookie.net/terraria_gamepedia/images/1/1d/Wyvern_Head.png/revision/latest/scale-to-width-down/36?cb=20170421215825) <br> [Wyvern](https://terraria.fandom.com/wiki/Wyvern) | 1 in 2 (0.5%) (single item drop) 
  | ![KuijiaLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Kuijia/KuijiaLegs.png) | ![Wyvern](https://static.wikia.nocookie.net/terraria_gamepedia/images/1/1d/Wyvern_Head.png/revision/latest/scale-to-width-down/36?cb=20170421215825) <br> [Wyvern](https://terraria.fandom.com/wiki/Wyvern) | 1 in 2 (0.5%) (single item drop) 
 
+---
  | [Previous (Knightwalker)](/Qubus0/JourneyTrend/wiki/Knightwalker) | [Next (Magicgrill)](/Qubus0/JourneyTrend/wiki/Magicgrill)
  | ---- | ---- | 
+
+ | [< Back to Vanity set Catalog](/Qubus0/JourneyTrend/wiki/Vanity-Set-Catalog)
+ | ---- | 

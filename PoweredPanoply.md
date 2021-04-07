@@ -19,5 +19,9 @@
  | ![PoweredPanoplyBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/PoweredPanoply/PoweredPanoplyBody.png) | [Nanites](https://terraria.fandom.com/wiki/Nanites) (25) <br>[Any JourneyTrend:SilverBars](https://terraria.fandom.com/Alternative_crafting_ingredients) (12) <br> | [Iron Anvil](https://terraria.fandom.com/wiki/Iron_Anvil) | -
  | ![PoweredPanoplyLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/PoweredPanoply/PoweredPanoplyLegs.png) | [Nanites](https://terraria.fandom.com/wiki/Nanites) (15) <br>[Any JourneyTrend:SilverBars](https://terraria.fandom.com/Alternative_crafting_ingredients) (8) <br> | [Iron Anvil](https://terraria.fandom.com/wiki/Iron_Anvil) | -
 
+---
  | [Previous (Planetary)](/Qubus0/JourneyTrend/wiki/Planetary) | [Next (Rookie)](/Qubus0/JourneyTrend/wiki/Rookie)
  | ---- | ---- | 
+
+ | [< Back to Vanity set Catalog](/Qubus0/JourneyTrend/wiki/Vanity-Set-Catalog)
+ | ---- | 

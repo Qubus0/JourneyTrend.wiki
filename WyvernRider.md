@@ -19,5 +19,9 @@
  | ![WyvernRiderBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/WyvernRider/WyvernRiderBody.png) | [Silk](https://terraria.fandom.com/wiki/Silk) (8) <br>[Cloud](https://terraria.fandom.com/wiki/Cloud) (10) <br>[Soul of Flight](https://terraria.fandom.com/wiki/Soul_of_Flight) (1) <br> | [Sky Mill](https://terraria.fandom.com/wiki/Sky_Mill) | -
  | ![WyvernRiderLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/WyvernRider/WyvernRiderLegs.png) | [Silk](https://terraria.fandom.com/wiki/Silk) (5) <br>[Cloud](https://terraria.fandom.com/wiki/Cloud) (8) <br>[Soul of Flight](https://terraria.fandom.com/wiki/Soul_of_Flight) (1) <br> | [Sky Mill](https://terraria.fandom.com/wiki/Sky_Mill) | -
 
+---
  | [Previous (Witchsvoid)](/Qubus0/JourneyTrend/wiki/Witchsvoid) | [Next (Andromedapilot)](/Qubus0/JourneyTrend/wiki/Andromedapilot)
  | ---- | ---- | 
+
+ | [< Back to Vanity set Catalog](/Qubus0/JourneyTrend/wiki/Vanity-Set-Catalog)
+ | ---- | 

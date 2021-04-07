@@ -28,5 +28,9 @@
  | ![RookieLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Rookie/RookieLegs.png) | ![Granite Golem](https://static.wikia.nocookie.net/terraria_gamepedia/images/4/4e/Granite_Golem.png/revision/latest/scale-to-width-down/40?cb=20150701102858) <br> [Granite Golem](https://terraria.fandom.com/wiki/Granite_Golem) | 1 in 15 (0.067%)
  | ![RookieLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Rookie/RookieLegs.png) | ![Granite Elemental](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/bc/Granite_Elemental.png/revision/latest/scale-to-width-down/40?cb=20200831183247) <br> [Granite Elemental](https://terraria.fandom.com/wiki/Granite_Elemental) | 1 in 15 (0.067%)
 
+---
  | [Previous (Poweredpanoply)](/Qubus0/JourneyTrend/wiki/Poweredpanoply) | [Next (Seabuckthorntea)](/Qubus0/JourneyTrend/wiki/Seabuckthorntea)
  | ---- | ---- | 
+
+ | [< Back to Vanity set Catalog](/Qubus0/JourneyTrend/wiki/Vanity-Set-Catalog)
+ | ---- | 

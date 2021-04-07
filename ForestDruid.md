@@ -17,5 +17,9 @@
 
 ### Obtaining
 
+---
  | [Previous (Duality)](/Qubus0/JourneyTrend/wiki/Duality) | [Next (Granite)](/Qubus0/JourneyTrend/wiki/Granite)
  | ---- | ---- | 
+
+ | [< Back to Vanity set Catalog](/Qubus0/JourneyTrend/wiki/Vanity-Set-Catalog)
+ | ---- | 

@@ -22,5 +22,9 @@
  | ![KnightOfJudgementLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/KnightOfJudgement/KnightOfJudgementLegs.png) | ![Paladin](https://static.wikia.nocookie.net/terraria_gamepedia/images/b/b2/Paladin.png/revision/latest/scale-to-width-down/58?cb=20200521173908) <br> [Paladin](https://terraria.fandom.com/wiki/Paladin) | 3 in 50 (0.06%)
  | ![KnightOfJudgementLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/KnightOfJudgement/KnightOfJudgementLegs.png) | ![Blue Armored Bones](https://static.wikia.nocookie.net/terraria_gamepedia/images/d/d7/Blue_Armored_Bones_1.png/revision/latest/scale-to-width-down/34?cb=20200530060830) <br> [Blue Armored Bones](https://terraria.fandom.com/wiki/Blue_Armored_Bones) | 1 in 100 (0.01%)
 
+---
  | [Previous (Kingfisher)](/Qubus0/JourneyTrend/wiki/Kingfisher) | [Next (Knightwalker)](/Qubus0/JourneyTrend/wiki/Knightwalker)
  | ---- | ---- | 
+
+ | [< Back to Vanity set Catalog](/Qubus0/JourneyTrend/wiki/Vanity-Set-Catalog)
+ | ---- | 

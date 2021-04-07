@@ -17,5 +17,9 @@
  | :----: | :----: | :----: | 
  | ![ShootsatonBag](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Shootsaton/ShootsatonBag.png) | ![Tavernkeep](https://static.wikia.nocookie.net/terraria_gamepedia/images/8/81/Tavernkeep.png/revision/latest/scale-to-width-down/32?cb=20161115191006) <br> [Tavernkeep](https://terraria.fandom.com/wiki/Tavernkeep) | 1 in 4 (0.25%)
 
+---
  | [Previous (Shark)](/Qubus0/JourneyTrend/wiki/Shark) | [Next (Starlightdream)](/Qubus0/JourneyTrend/wiki/Starlightdream)
  | ---- | ---- | 
+
+ | [< Back to Vanity set Catalog](/Qubus0/JourneyTrend/wiki/Vanity-Set-Catalog)
+ | ---- | 

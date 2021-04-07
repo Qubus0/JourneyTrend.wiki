@@ -19,5 +19,9 @@
  | ![JourneymanBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Journeyman/JourneymanBody.png) | ![Traveling Merchant](https://static.wikia.nocookie.net/terraria_gamepedia/images/3/37/Traveling_Merchant.png/revision/latest/scale-to-width-down/30?cb=20150704081454) <br> [Traveling Merchant](https://terraria.fandom.com/wiki/Traveling_Merchant) | 15![Gold](images/coins/gold.png) 
  | ![JourneymanLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Journeyman/JourneymanLegs.png) | ![Traveling Merchant](https://static.wikia.nocookie.net/terraria_gamepedia/images/3/37/Traveling_Merchant.png/revision/latest/scale-to-width-down/30?cb=20150704081454) <br> [Traveling Merchant](https://terraria.fandom.com/wiki/Traveling_Merchant) | 15![Gold](images/coins/gold.png) 
 
+---
  | [Previous (Ironcore)](/Qubus0/JourneyTrend/wiki/Ironcore) | [Next (Kingfisher)](/Qubus0/JourneyTrend/wiki/Kingfisher)
  | ---- | ---- | 
+
+ | [< Back to Vanity set Catalog](/Qubus0/JourneyTrend/wiki/Vanity-Set-Catalog)
+ | ---- | 

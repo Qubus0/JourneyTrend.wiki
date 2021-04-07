@@ -32,5 +32,9 @@
  | ![TerraLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Terra/TerraLegs.png) | ![Nailhead](https://static.wikia.nocookie.net/terraria_gamepedia/images/7/73/Nailhead.png/revision/latest/scale-to-width-down/26?cb=20150701102948) <br> [Nailhead](https://terraria.fandom.com/wiki/Nailhead) | 1 in 40 (0.025%)
  | ![TerraLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Terra/TerraLegs.png) | ![Reaper](https://static.wikia.nocookie.net/terraria_gamepedia/images/6/6a/Reaper.png/revision/latest/scale-to-width-down/34?cb=20171130031709) <br> [Reaper](https://terraria.fandom.com/wiki/Reaper) | 1 in 40 (0.025%)
 
+---
  | [Previous (Swamphorror)](/Qubus0/JourneyTrend/wiki/Swamphorror) | [Next (Traveller)](/Qubus0/JourneyTrend/wiki/Traveller)
  | ---- | ---- | 
+
+ | [< Back to Vanity set Catalog](/Qubus0/JourneyTrend/wiki/Vanity-Set-Catalog)
+ | ---- | 

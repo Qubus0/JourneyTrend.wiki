@@ -19,5 +19,9 @@
  | ![NightlightBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Nightlight/NightlightBody.png) | [Silk](https://terraria.fandom.com/wiki/Silk) (15) <br>[Moonglow](https://terraria.fandom.com/wiki/Moonglow) (15) <br> | [Loom](https://terraria.fandom.com/wiki/Loom) | -
  | ![NightlightLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Nightlight/NightlightLegs.png) | [Silk](https://terraria.fandom.com/wiki/Silk) (15) <br>[Moonglow](https://terraria.fandom.com/wiki/Moonglow) (5) <br> | [Loom](https://terraria.fandom.com/wiki/Loom) | -
 
+---
  | [Previous (Nexus)](/Qubus0/JourneyTrend/wiki/Nexus) | [Next (Ninetailedfox)](/Qubus0/JourneyTrend/wiki/Ninetailedfox)
  | ---- | ---- | 
+
+ | [< Back to Vanity set Catalog](/Qubus0/JourneyTrend/wiki/Vanity-Set-Catalog)
+ | ---- | 

@@ -19,5 +19,9 @@
  | ![MushroomAlchemistBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/MushroomAlchemist/MushroomAlchemistBody.png) | ![Truffle](https://static.wikia.nocookie.net/terraria_gamepedia/images/f/f2/Truffle.png/revision/latest/scale-to-width-down/30?cb=20200704192524) <br> [Truffle](https://terraria.fandom.com/wiki/Truffle) | 20![Gold](images/coins/gold.png) 
  | ![MushroomAlchemistLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/MushroomAlchemist/MushroomAlchemistLegs.png) | ![Truffle](https://static.wikia.nocookie.net/terraria_gamepedia/images/f/f2/Truffle.png/revision/latest/scale-to-width-down/30?cb=20200704192524) <br> [Truffle](https://terraria.fandom.com/wiki/Truffle) | 20![Gold](images/coins/gold.png) 
 
+---
  | [Previous (Mothron)](/Qubus0/JourneyTrend/wiki/Mothron) | [Next (Nexus)](/Qubus0/JourneyTrend/wiki/Nexus)
  | ---- | ---- | 
+
+ | [< Back to Vanity set Catalog](/Qubus0/JourneyTrend/wiki/Vanity-Set-Catalog)
+ | ---- | 

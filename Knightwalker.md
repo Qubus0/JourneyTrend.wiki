@@ -23,5 +23,9 @@
  | ![KnightwalkerBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Knightwalker/KnightwalkerBody.png) | [Unicorn Horn](https://terraria.fandom.com/wiki/Unicorn_Horn) (5) <br>[Tissue Sample](https://terraria.fandom.com/wiki/Tissue_Sample) (5) <br>[Ichor](https://terraria.fandom.com/wiki/Ichor) (5) <br>[Any IronBar](https://terraria.fandom.com/Alternative_crafting_ingredients) (20) <br> | [Hellforge](https://terraria.fandom.com/wiki/Hellforge) | -
  | ![KnightwalkerLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Knightwalker/KnightwalkerLegs.png) | [Unicorn Horn](https://terraria.fandom.com/wiki/Unicorn_Horn) (5) <br>[Tissue Sample](https://terraria.fandom.com/wiki/Tissue_Sample) (5) <br>[Ichor](https://terraria.fandom.com/wiki/Ichor) (5) <br>[Any IronBar](https://terraria.fandom.com/Alternative_crafting_ingredients) (15) <br> | [Hellforge](https://terraria.fandom.com/wiki/Hellforge) | -
 
+---
  | [Previous (Knightofjudgement)](/Qubus0/JourneyTrend/wiki/Knightofjudgement) | [Next (Kuijia)](/Qubus0/JourneyTrend/wiki/Kuijia)
  | ---- | ---- | 
+
+ | [< Back to Vanity set Catalog](/Qubus0/JourneyTrend/wiki/Vanity-Set-Catalog)
+ | ---- | 

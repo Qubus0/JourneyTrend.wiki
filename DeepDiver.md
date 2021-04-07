@@ -19,5 +19,9 @@
  | ![DeepDiverBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/DeepDiver/DeepDiverBody.png) | ![Pirate](https://static.wikia.nocookie.net/terraria_gamepedia/images/7/7d/Pirate.png/revision/latest/scale-to-width-down/26?cb=20170421220847) <br> [Pirate](https://terraria.fandom.com/wiki/Pirate) | 10![Gold](images/coins/gold.png) 
  | ![DeepDiverLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/DeepDiver/DeepDiverLegs.png) | ![Pirate](https://static.wikia.nocookie.net/terraria_gamepedia/images/7/7d/Pirate.png/revision/latest/scale-to-width-down/26?cb=20170421220847) <br> [Pirate](https://terraria.fandom.com/wiki/Pirate) | 10![Gold](images/coins/gold.png) 
 
+---
  | [Previous (Cyberangel)](/Qubus0/JourneyTrend/wiki/Cyberangel) | [Next (Draugr)](/Qubus0/JourneyTrend/wiki/Draugr)
  | ---- | ---- | 
+
+ | [< Back to Vanity set Catalog](/Qubus0/JourneyTrend/wiki/Vanity-Set-Catalog)
+ | ---- | 

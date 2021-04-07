@@ -13,5 +13,9 @@
 
 ### Obtaining
 
+---
  | [Previous (Traveller)](/Qubus0/JourneyTrend/wiki/Traveller) | [Next (Witchsvoid)](/Qubus0/JourneyTrend/wiki/Witchsvoid)
  | ---- | ---- | 
+
+ | [< Back to Vanity set Catalog](/Qubus0/JourneyTrend/wiki/Vanity-Set-Catalog)
+ | ---- | 

@@ -19,5 +19,9 @@
  | ![HellWardenBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/HellWarden/HellWardenBody.png) | [Hellstone Bar](https://terraria.fandom.com/wiki/Hellstone_Bar) (5) <br>[Lava Bucket](https://terraria.fandom.com/wiki/Lava_Bucket) (1) <br> | [Hellforge](https://terraria.fandom.com/wiki/Hellforge) | [Lava](https://terraria.fandom.com/Lava)
  | ![HellWardenLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/HellWarden/HellWardenLegs.png) | [Hellstone Bar](https://terraria.fandom.com/wiki/Hellstone_Bar) (5) <br>[Lava Bucket](https://terraria.fandom.com/wiki/Lava_Bucket) (1) <br> | [Hellforge](https://terraria.fandom.com/wiki/Hellforge) | [Lava](https://terraria.fandom.com/Lava)
 
+---
  | [Previous (Grid)](/Qubus0/JourneyTrend/wiki/Grid) | [Next (Hivenet)](/Qubus0/JourneyTrend/wiki/Hivenet)
  | ---- | ---- | 
+
+ | [< Back to Vanity set Catalog](/Qubus0/JourneyTrend/wiki/Vanity-Set-Catalog)
+ | ---- | 

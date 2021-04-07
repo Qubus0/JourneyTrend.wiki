@@ -19,5 +19,9 @@
  | ![ContainmentSuitBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/ContainmentSuit/ContainmentSuitBody.png) | [Silk](https://terraria.fandom.com/wiki/Silk) (3) <br>[Wire](https://terraria.fandom.com/wiki/Wire) (4) <br>[Any IronBar](https://terraria.fandom.com/Alternative_crafting_ingredients) (3) <br> | [Heavy Work Bench](https://terraria.fandom.com/wiki/Heavy_Work_Bench) | -
  | ![ContainmentSuitLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/ContainmentSuit/ContainmentSuitLegs.png) | [Silk](https://terraria.fandom.com/wiki/Silk) (2) <br>[Wire](https://terraria.fandom.com/wiki/Wire) (2) <br>[Any IronBar](https://terraria.fandom.com/Alternative_crafting_ingredients) (3) <br> | [Heavy Work Bench](https://terraria.fandom.com/wiki/Heavy_Work_Bench) | -
 
+---
  | [Previous (Bubblehead)](/Qubus0/JourneyTrend/wiki/Bubblehead) | [Next (Cosmicterror)](/Qubus0/JourneyTrend/wiki/Cosmicterror)
  | ---- | ---- | 
+
+ | [< Back to Vanity set Catalog](/Qubus0/JourneyTrend/wiki/Vanity-Set-Catalog)
+ | ---- | 

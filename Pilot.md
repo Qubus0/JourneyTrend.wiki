@@ -18,5 +18,9 @@
  | ![PilotHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Pilot/PilotHead.png) | ![Wyvern](https://static.wikia.nocookie.net/terraria_gamepedia/images/1/1d/Wyvern_Head.png/revision/latest/scale-to-width-down/36?cb=20170421215825) <br> [Wyvern](https://terraria.fandom.com/wiki/Wyvern) | 1 in 3 (0.333%) (single item drop) 
  | ![PilotBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Pilot/PilotBody.png) | ![Wyvern](https://static.wikia.nocookie.net/terraria_gamepedia/images/1/1d/Wyvern_Head.png/revision/latest/scale-to-width-down/36?cb=20170421215825) <br> [Wyvern](https://terraria.fandom.com/wiki/Wyvern) | 1 in 3 (0.333%) (single item drop) 
 
+---
  | [Previous (Ninetailedfox)](/Qubus0/JourneyTrend/wiki/Ninetailedfox) | [Next (Planetary)](/Qubus0/JourneyTrend/wiki/Planetary)
  | ---- | ---- | 
+
+ | [< Back to Vanity set Catalog](/Qubus0/JourneyTrend/wiki/Vanity-Set-Catalog)
+ | ---- | 

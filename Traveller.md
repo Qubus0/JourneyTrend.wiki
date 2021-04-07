@@ -13,5 +13,9 @@
 
 ### Obtaining
 
+---
  | [Previous (Terra)](/Qubus0/JourneyTrend/wiki/Terra) | [Next (Treesuit)](/Qubus0/JourneyTrend/wiki/Treesuit)
  | ---- | ---- | 
+
+ | [< Back to Vanity set Catalog](/Qubus0/JourneyTrend/wiki/Vanity-Set-Catalog)
+ | ---- | 

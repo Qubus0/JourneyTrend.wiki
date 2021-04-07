@@ -19,5 +19,9 @@
  | ![DualityBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Duality/DualityBody.png) | [Light Shard](https://terraria.fandom.com/wiki/Light_Shard) (1) <br>[Dark Shard](https://terraria.fandom.com/wiki/Dark_Shard) (1) <br> | [Loom](https://terraria.fandom.com/wiki/Loom) | -
  | ![DualityLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Duality/DualityLegs.png) | [Light Shard](https://terraria.fandom.com/wiki/Light_Shard) (1) <br>[Dark Shard](https://terraria.fandom.com/wiki/Dark_Shard) (1) <br> | [Loom](https://terraria.fandom.com/wiki/Loom) | -
 
+---
  | [Previous (Draugr)](/Qubus0/JourneyTrend/wiki/Draugr) | [Next (Forestdruid)](/Qubus0/JourneyTrend/wiki/Forestdruid)
  | ---- | ---- | 
+
+ | [< Back to Vanity set Catalog](/Qubus0/JourneyTrend/wiki/Vanity-Set-Catalog)
+ | ---- | 

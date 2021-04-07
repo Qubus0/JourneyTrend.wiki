@@ -13,5 +13,9 @@
 
 ### Obtaining
 
+---
  | [Previous (Pilot)](/Qubus0/JourneyTrend/wiki/Pilot) | [Next (Poweredpanoply)](/Qubus0/JourneyTrend/wiki/Poweredpanoply)
  | ---- | ---- | 
+
+ | [< Back to Vanity set Catalog](/Qubus0/JourneyTrend/wiki/Vanity-Set-Catalog)
+ | ---- | 

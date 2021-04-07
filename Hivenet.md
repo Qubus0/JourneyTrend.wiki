@@ -19,5 +19,9 @@
  | ![HivenetBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Hivenet/HivenetBody.png) | [Copper Bar](https://terraria.fandom.com/wiki/Copper_Bar) (10) <br>[Bee Wax](https://terraria.fandom.com/wiki/Bee_Wax) (8) <br>[Wire](https://terraria.fandom.com/wiki/Wire) (5) <br> | [Iron Anvil](https://terraria.fandom.com/wiki/Iron_Anvil) | -
  | ![HivenetLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Hivenet/HivenetLegs.png) | [Copper Bar](https://terraria.fandom.com/wiki/Copper_Bar) (10) <br>[Bee Wax](https://terraria.fandom.com/wiki/Bee_Wax) (5) <br>[Wire](https://terraria.fandom.com/wiki/Wire) (3) <br> | [Iron Anvil](https://terraria.fandom.com/wiki/Iron_Anvil) | -
 
+---
  | [Previous (Hellwarden)](/Qubus0/JourneyTrend/wiki/Hellwarden) | [Next (Invisible)](/Qubus0/JourneyTrend/wiki/Invisible)
  | ---- | ---- | 
+
+ | [< Back to Vanity set Catalog](/Qubus0/JourneyTrend/wiki/Vanity-Set-Catalog)
+ | ---- | 

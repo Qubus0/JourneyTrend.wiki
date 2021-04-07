@@ -32,5 +32,9 @@
  | ![ShadowFiendLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/ShadowFiend/ShadowFiendLegs.png) | ![World Feeder](https://static.wikia.nocookie.net/terraria_gamepedia/images/c/c8/World_Feeder_Head.png/revision/latest/scale-to-width-down/34?cb=20170421223257) <br> [World Feeder](https://terraria.fandom.com/wiki/World_Feeder) | 1 in 80 (0.013%)
  | ![ShadowFiendLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/ShadowFiend/ShadowFiendLegs.png) | ![Ichor Sticker](https://static.wikia.nocookie.net/terraria_gamepedia/images/8/8e/Ichor_Sticker.png/revision/latest/scale-to-width-down/62?cb=20200521181745) <br> [Ichor Sticker](https://terraria.fandom.com/wiki/Ichor_Sticker) | 1 in 60 (0.017%)
 
+---
  | [Previous (Seahunter)](/Qubus0/JourneyTrend/wiki/Seahunter) | [Next (Shadowspell)](/Qubus0/JourneyTrend/wiki/Shadowspell)
  | ---- | ---- | 
+
+ | [< Back to Vanity set Catalog](/Qubus0/JourneyTrend/wiki/Vanity-Set-Catalog)
+ | ---- | 

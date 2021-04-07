@@ -76,5 +76,9 @@
  | ![CosmicTerrorLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/CosmicTerror/CosmicTerrorLegs.png) | ![Alien Queen](https://static.wikia.nocookie.net/terraria_gamepedia/images/d/d8/Alien_Queen.png/revision/latest/scale-to-width-down/54?cb=20150701100644) <br> [Alien Queen](https://terraria.fandom.com/wiki/Alien_Queen) | 1 in 999 (0.001%) (single item drop) 
  | ![CosmicTerrorLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/CosmicTerror/CosmicTerrorLegs.png) | ![Vortexian](https://static.wikia.nocookie.net/terraria_gamepedia/images/a/a0/Vortexian.png/revision/latest/scale-to-width-down/36?cb=20150701100912) <br> [Vortexian](https://terraria.fandom.com/wiki/Vortexian) | 1 in 999 (0.001%) (single item drop) 
 
+---
  | [Previous (Containmentsuit)](/Qubus0/JourneyTrend/wiki/Containmentsuit) | [Next (Crystallegacy)](/Qubus0/JourneyTrend/wiki/Crystallegacy)
  | ---- | ---- | 
+
+ | [< Back to Vanity set Catalog](/Qubus0/JourneyTrend/wiki/Vanity-Set-Catalog)
+ | ---- | 

@@ -28,5 +28,9 @@
  | ![SwampHorrorLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/SwampHorror/SwampHorrorLegs.png) | ![Wall Creeper](https://static.wikia.nocookie.net/terraria_gamepedia/images/8/89/Wall_Creeper.png/revision/latest/scale-to-width-down/56?cb=20200804000512) <br> [Wall Creeper](https://terraria.fandom.com/wiki/Wall_Creeper) | 1 in 200 (0.005%)
  | ![SwampHorrorLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/SwampHorror/SwampHorrorLegs.png) | ![Wall Creeper](https://static.wikia.nocookie.net/terraria_gamepedia/images/8/8c/Wall_Creeper_%28ground%29.png/revision/latest/scale-to-width-down/62?cb=20200803155511) <br> [Wall Creeper](https://terraria.fandom.com/wiki/Wall_Creeper) | 1 in 200 (0.005%)
 
+---
  | [Previous (Stormconqueror)](/Qubus0/JourneyTrend/wiki/Stormconqueror) | [Next (Terra)](/Qubus0/JourneyTrend/wiki/Terra)
  | ---- | ---- | 
+
+ | [< Back to Vanity set Catalog](/Qubus0/JourneyTrend/wiki/Vanity-Set-Catalog)
+ | ---- | 

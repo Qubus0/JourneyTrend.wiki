@@ -19,5 +19,9 @@
  | ![GraniteBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Granite/GraniteBody.png) | [Granite Block](https://terraria.fandom.com/wiki/Granite_Block) (25) <br> | [Iron Anvil](https://terraria.fandom.com/wiki/Iron_Anvil) | -
  | ![GraniteLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Granite/GraniteLegs.png) | [Granite Block](https://terraria.fandom.com/wiki/Granite_Block) (15) <br> | [Iron Anvil](https://terraria.fandom.com/wiki/Iron_Anvil) | -
 
+---
  | [Previous (Forestdruid)](/Qubus0/JourneyTrend/wiki/Forestdruid) | [Next (Grid)](/Qubus0/JourneyTrend/wiki/Grid)
  | ---- | ---- | 
+
+ | [< Back to Vanity set Catalog](/Qubus0/JourneyTrend/wiki/Vanity-Set-Catalog)
+ | ---- | 

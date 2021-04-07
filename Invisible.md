@@ -19,5 +19,9 @@
  | ![InvisibleBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Invisible/InvisibleBody.png) | [Glass](https://terraria.fandom.com/wiki/Glass) (1) <br> | [By Hand](https://terraria.fandom.com/By_Hand) | [Water](https://terraria.fandom.com/Water)
  | ![InvisibleLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Invisible/InvisibleLegs.png) | [Glass](https://terraria.fandom.com/wiki/Glass) (1) <br> | [By Hand](https://terraria.fandom.com/By_Hand) | [Water](https://terraria.fandom.com/Water)
 
+---
  | [Previous (Hivenet)](/Qubus0/JourneyTrend/wiki/Hivenet) | [Next (Ironcore)](/Qubus0/JourneyTrend/wiki/Ironcore)
  | ---- | ---- | 
+
+ | [< Back to Vanity set Catalog](/Qubus0/JourneyTrend/wiki/Vanity-Set-Catalog)
+ | ---- | 

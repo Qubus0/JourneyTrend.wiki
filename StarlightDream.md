@@ -13,5 +13,9 @@
 
 ### Obtaining
 
+---
  | [Previous (Shootsaton)](/Qubus0/JourneyTrend/wiki/Shootsaton) | [Next (Stormconqueror)](/Qubus0/JourneyTrend/wiki/Stormconqueror)
  | ---- | ---- | 
+
+ | [< Back to Vanity set Catalog](/Qubus0/JourneyTrend/wiki/Vanity-Set-Catalog)
+ | ---- | 

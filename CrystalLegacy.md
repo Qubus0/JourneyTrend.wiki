@@ -19,5 +19,9 @@
  | ![CrystalLegacyBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/CrystalLegacy/CrystalLegacyBody.png) | [Crystal Shard](https://terraria.fandom.com/wiki/Crystal_Shard) (25) <br> | [Iron Anvil](https://terraria.fandom.com/wiki/Iron_Anvil) | -
  | ![CrystalLegacyLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/CrystalLegacy/CrystalLegacyLegs.png) | [Crystal Shard](https://terraria.fandom.com/wiki/Crystal_Shard) (15) <br> | [Iron Anvil](https://terraria.fandom.com/wiki/Iron_Anvil) | -
 
+---
  | [Previous (Cosmicterror)](/Qubus0/JourneyTrend/wiki/Cosmicterror) | [Next (Cyberangel)](/Qubus0/JourneyTrend/wiki/Cyberangel)
  | ---- | ---- | 
+
+ | [< Back to Vanity set Catalog](/Qubus0/JourneyTrend/wiki/Vanity-Set-Catalog)
+ | ---- | 
