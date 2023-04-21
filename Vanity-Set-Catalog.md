@@ -18,7 +18,6 @@
  | ![GridHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Grid/GridHead.png) | [Grid](/Qubus0/JourneyTrend/wiki/Grid)
  | ![HellWardenHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/HellWarden/HellWardenHead.png) | [HellWarden](/Qubus0/JourneyTrend/wiki/HellWarden)
  | ![HivenetHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Hivenet/HivenetHead.png) | [Hivenet](/Qubus0/JourneyTrend/wiki/Hivenet)
- | ![InvisibleHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Invisible/InvisibleHead.png) | [Invisible](/Qubus0/JourneyTrend/wiki/Invisible)
  | ![IronCoreHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/IronCore/IronCoreHead.png) | [IronCore](/Qubus0/JourneyTrend/wiki/IronCore)
  | ![JourneymanHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Journeyman/JourneymanHead.png) | [Journeyman](/Qubus0/JourneyTrend/wiki/Journeyman)
  | ![KingfisherHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Kingfisher/KingfisherHead.png) | [Kingfisher](/Qubus0/JourneyTrend/wiki/Kingfisher)
