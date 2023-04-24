@@ -12,6 +12,11 @@
  | Starlight Dream Bag | ![StarlightDreamBag](/Qubus0/JourneyTrend/blob/master/Items/Vanity/StarlightDream/StarlightDreamBag.png) | Spriting assisted by Cakeboiii <br> 
 
 ### Obtaining
+#### Special
+
+|                                                   Part                                                    |                                 Obtaining                                  |      Chance      |
+|:---------------------------------------------------------------------------------------------------------:|:--------------------------------------------------------------------------:|:----------------:|
+| ![StarlightDreamBag](/Qubus0/JourneyTrend/blob/master/Items/Vanity/StarlightDream/StarlightDreamBag.png)  | May appear when a falling star hits the ground. Disappears in the morning. | 1 in 300 (0.33%) |
 
 ---
  | [Previous (Shootsaton)](/Qubus0/JourneyTrend/wiki/Shootsaton) | [Next (Stormconqueror)](/Qubus0/JourneyTrend/wiki/Stormconqueror)
