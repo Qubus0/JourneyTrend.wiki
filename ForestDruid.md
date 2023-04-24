@@ -16,6 +16,12 @@
  | ![ForestDruidHead1.png](/Qubus0/JourneyTrend/blob/master/Items/Vanity/ForestDruid/ForestDruidHead1.png) | ![ForestDruidHead2.png](/Qubus0/JourneyTrend/blob/master/Items/Vanity/ForestDruid/ForestDruidHead2.png)
 
 ### Obtaining
+#### Found in
+
+|                                               Part                                               |                               Location                                |     Chance     |
+|:------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------:|:--------------:|
+| ![ForestDruidBag](/Qubus0/JourneyTrend/blob/master/Items/Vanity/ForestDruid/ForestDruidBag.png)  | [Living Wood Chest](https://terraria.wiki.gg/wiki/Living_Wood_Chest)  |  1 in 2 (50%)  |
+
 
 ---
  | [Previous (Duality)](/Qubus0/JourneyTrend/wiki/Duality) | [Next (Granite)](/Qubus0/JourneyTrend/wiki/Granite)

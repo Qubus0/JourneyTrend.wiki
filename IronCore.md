@@ -19,9 +19,15 @@
  | ![IronCoreBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/IronCore/IronCoreBody.png) | ![Possessed Armor](https://static.wikia.nocookie.net/terraria_gamepedia/images/5/55/Possessed_Armor.png/revision/latest/scale-to-width-down/28?cb=20140526012145) <br> [Possessed Armor](https://terraria.fandom.com/wiki/Possessed_Armor) | 1 in 200 (0.5%)
  | ![IronCoreLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/IronCore/IronCoreLegs.png) | ![Possessed Armor](https://static.wikia.nocookie.net/terraria_gamepedia/images/5/55/Possessed_Armor.png/revision/latest/scale-to-width-down/28?cb=20140526012145) <br> [Possessed Armor](https://terraria.fandom.com/wiki/Possessed_Armor) | 1 in 200 (0.5%)
 
+#### Found in
+
+|                                          Part                                           |                          Location                          |     Chance     |
+|:----:|:----------------------------------------------------------:|:--------------:|
+| ![IronCoreBag](/Qubus0/JourneyTrend/blob/master/Items/Vanity/IronCore/IronCoreBag.png)  | [Frozen Chest](https://terraria.wiki.gg/wiki/Frozen_Chest) |  1 in 4 (25%)  |
+
 ---
- | [Previous (Invisible)](/Qubus0/JourneyTrend/wiki/Invisible) | [Next (Journeyman)](/Qubus0/JourneyTrend/wiki/Journeyman)
- | ---- | ---- | 
+ | [Previous (Hivenet)](/Qubus0/JourneyTrend/wiki/Hivenet) | [Next (Journeyman)](/Qubus0/JourneyTrend/wiki/Journeyman)
+ |-----------------------------------------------------------| ---- | 
 
  | [< Back to Vanity set Catalog](/Qubus0/JourneyTrend/wiki/Vanity-Set-Catalog)
  | ---- | 

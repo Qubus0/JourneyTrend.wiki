@@ -13,6 +13,12 @@
 
 ### Obtaining
 
+#### Found in
+
+|                                          Part                                           |                           Location                           |     Chance     |
+|:----:|:------------------------------------------------------------:|:--------------:|
+| ![PlanetaryBag](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Planetary/PlanetaryBag.png)  | [Skyware Chest](https://terraria.wiki.gg/wiki/Skyware_Chest) |  1 in 4 (25%)  |
+
 ---
  | [Previous (Pilot)](/Qubus0/JourneyTrend/wiki/Pilot) | [Next (Poweredpanoply)](/Qubus0/JourneyTrend/wiki/Poweredpanoply)
  | ---- | ---- | 
