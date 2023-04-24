@@ -15,9 +15,9 @@
 #### Dropped by
  | Part | Entity | Rate
  | :----: | :----: | :----: | 
- | ![IronCoreHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/IronCore/IronCoreHead.png) | ![Possessed Armor](https://static.wikia.nocookie.net/terraria_gamepedia/images/5/55/Possessed_Armor.png/revision/latest/scale-to-width-down/28?cb=20140526012145) <br> [Possessed Armor](https://terraria.fandom.com/wiki/Possessed_Armor) | 1 in 200 (0.5%)
- | ![IronCoreBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/IronCore/IronCoreBody.png) | ![Possessed Armor](https://static.wikia.nocookie.net/terraria_gamepedia/images/5/55/Possessed_Armor.png/revision/latest/scale-to-width-down/28?cb=20140526012145) <br> [Possessed Armor](https://terraria.fandom.com/wiki/Possessed_Armor) | 1 in 200 (0.5%)
- | ![IronCoreLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/IronCore/IronCoreLegs.png) | ![Possessed Armor](https://static.wikia.nocookie.net/terraria_gamepedia/images/5/55/Possessed_Armor.png/revision/latest/scale-to-width-down/28?cb=20140526012145) <br> [Possessed Armor](https://terraria.fandom.com/wiki/Possessed_Armor) | 1 in 200 (0.5%)
+ | ![IronCoreHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/IronCore/IronCoreHead.png) | ![Possessed Armor](https://static.wikia.nocookie.net/terraria_gamepedia/images/5/55/Possessed_Armor.png/revision/latest/scale-to-width-down/28?cb=20140526012145) <br> [Possessed Armor](https://terraria.wiki.gg/wiki/Possessed_Armor) | 1 in 200 (0.5%)
+ | ![IronCoreBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/IronCore/IronCoreBody.png) | ![Possessed Armor](https://static.wikia.nocookie.net/terraria_gamepedia/images/5/55/Possessed_Armor.png/revision/latest/scale-to-width-down/28?cb=20140526012145) <br> [Possessed Armor](https://terraria.wiki.gg/wiki/Possessed_Armor) | 1 in 200 (0.5%)
+ | ![IronCoreLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/IronCore/IronCoreLegs.png) | ![Possessed Armor](https://static.wikia.nocookie.net/terraria_gamepedia/images/5/55/Possessed_Armor.png/revision/latest/scale-to-width-down/28?cb=20140526012145) <br> [Possessed Armor](https://terraria.wiki.gg/wiki/Possessed_Armor) | 1 in 200 (0.5%)
 
 #### Found in
 

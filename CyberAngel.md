@@ -19,9 +19,9 @@
 #### Bought
  | Part | NPC | Price
  | :----: | :----: | ---- | 
- | ![CyberAngelHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/CyberAngel/CyberAngelHead.png) | ![Cyborg](https://static.wikia.nocookie.net/terraria_gamepedia/images/a/a3/Cyborg.png/revision/latest/scale-to-width-down/24?cb=20161004001101) <br> [Cyborg](https://terraria.fandom.com/wiki/Cyborg) | 25![Gold](images/coins/gold.png) 
- | ![CyberAngelBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/CyberAngel/CyberAngelBody.png) | ![Cyborg](https://static.wikia.nocookie.net/terraria_gamepedia/images/a/a3/Cyborg.png/revision/latest/scale-to-width-down/24?cb=20161004001101) <br> [Cyborg](https://terraria.fandom.com/wiki/Cyborg) | 25![Gold](images/coins/gold.png) 
- | ![CyberAngelLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/CyberAngel/CyberAngelLegs.png) | ![Cyborg](https://static.wikia.nocookie.net/terraria_gamepedia/images/a/a3/Cyborg.png/revision/latest/scale-to-width-down/24?cb=20161004001101) <br> [Cyborg](https://terraria.fandom.com/wiki/Cyborg) | 25![Gold](images/coins/gold.png) 
+ | ![CyberAngelHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/CyberAngel/CyberAngelHead.png) | ![Cyborg](https://static.wikia.nocookie.net/terraria_gamepedia/images/a/a3/Cyborg.png/revision/latest/scale-to-width-down/24?cb=20161004001101) <br> [Cyborg](https://terraria.wiki.gg/wiki/Cyborg) | 25![Gold](images/coins/gold.png) 
+ | ![CyberAngelBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/CyberAngel/CyberAngelBody.png) | ![Cyborg](https://static.wikia.nocookie.net/terraria_gamepedia/images/a/a3/Cyborg.png/revision/latest/scale-to-width-down/24?cb=20161004001101) <br> [Cyborg](https://terraria.wiki.gg/wiki/Cyborg) | 25![Gold](images/coins/gold.png) 
+ | ![CyberAngelLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/CyberAngel/CyberAngelLegs.png) | ![Cyborg](https://static.wikia.nocookie.net/terraria_gamepedia/images/a/a3/Cyborg.png/revision/latest/scale-to-width-down/24?cb=20161004001101) <br> [Cyborg](https://terraria.wiki.gg/wiki/Cyborg) | 25![Gold](images/coins/gold.png) 
 
 ---
  | [Previous (Crystallegacy)](/Qubus0/JourneyTrend/wiki/Crystallegacy) | [Next (Deepdiver)](/Qubus0/JourneyTrend/wiki/Deepdiver)

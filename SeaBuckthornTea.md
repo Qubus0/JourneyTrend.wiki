@@ -15,9 +15,9 @@
 #### Bought
  | Part | NPC | Price
  | :----: | :----: | ---- | 
- | ![SeaBuckthornTeaHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/SeaBuckthornTea/SeaBuckthornTeaHead.png) | ![Tavernkeep](https://static.wikia.nocookie.net/terraria_gamepedia/images/8/81/Tavernkeep.png/revision/latest/scale-to-width-down/32?cb=20161115191006) <br> [Tavernkeep](https://terraria.fandom.com/wiki/Tavernkeep) | 25![Gold](images/coins/gold.png) 
- | ![SeaBuckthornTeaBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/SeaBuckthornTea/SeaBuckthornTeaBody.png) | ![Tavernkeep](https://static.wikia.nocookie.net/terraria_gamepedia/images/8/81/Tavernkeep.png/revision/latest/scale-to-width-down/32?cb=20161115191006) <br> [Tavernkeep](https://terraria.fandom.com/wiki/Tavernkeep) | 25![Gold](images/coins/gold.png) 
- | ![SeaBuckthornTeaLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/SeaBuckthornTea/SeaBuckthornTeaLegs.png) | ![Tavernkeep](https://static.wikia.nocookie.net/terraria_gamepedia/images/8/81/Tavernkeep.png/revision/latest/scale-to-width-down/32?cb=20161115191006) <br> [Tavernkeep](https://terraria.fandom.com/wiki/Tavernkeep) | 25![Gold](images/coins/gold.png) 
+ | ![SeaBuckthornTeaHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/SeaBuckthornTea/SeaBuckthornTeaHead.png) | ![Tavernkeep](https://static.wikia.nocookie.net/terraria_gamepedia/images/8/81/Tavernkeep.png/revision/latest/scale-to-width-down/32?cb=20161115191006) <br> [Tavernkeep](https://terraria.wiki.gg/wiki/Tavernkeep) | 25![Gold](images/coins/gold.png) 
+ | ![SeaBuckthornTeaBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/SeaBuckthornTea/SeaBuckthornTeaBody.png) | ![Tavernkeep](https://static.wikia.nocookie.net/terraria_gamepedia/images/8/81/Tavernkeep.png/revision/latest/scale-to-width-down/32?cb=20161115191006) <br> [Tavernkeep](https://terraria.wiki.gg/wiki/Tavernkeep) | 25![Gold](images/coins/gold.png) 
+ | ![SeaBuckthornTeaLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/SeaBuckthornTea/SeaBuckthornTeaLegs.png) | ![Tavernkeep](https://static.wikia.nocookie.net/terraria_gamepedia/images/8/81/Tavernkeep.png/revision/latest/scale-to-width-down/32?cb=20161115191006) <br> [Tavernkeep](https://terraria.wiki.gg/wiki/Tavernkeep) | 25![Gold](images/coins/gold.png) 
 
 ---
  | [Previous (Rookie)](/Qubus0/JourneyTrend/wiki/Rookie) | [Next (Seahunter)](/Qubus0/JourneyTrend/wiki/Seahunter)

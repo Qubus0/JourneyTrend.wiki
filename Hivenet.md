@@ -15,9 +15,9 @@
 #### Crafting
  | Part | Ingredients | Crafting Station | Near Liquid
  | :----: | ---- | ---- | ---- | 
- | ![HivenetHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Hivenet/HivenetHead.png) | [Copper Bar](https://terraria.fandom.com/wiki/Copper_Bar) (8) <br>[Bee Wax](https://terraria.fandom.com/wiki/Bee_Wax) (8) <br>[Wire](https://terraria.fandom.com/wiki/Wire) (10) <br> | [Iron Anvil](https://terraria.fandom.com/wiki/Iron_Anvil) | -
- | ![HivenetBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Hivenet/HivenetBody.png) | [Copper Bar](https://terraria.fandom.com/wiki/Copper_Bar) (10) <br>[Bee Wax](https://terraria.fandom.com/wiki/Bee_Wax) (8) <br>[Wire](https://terraria.fandom.com/wiki/Wire) (5) <br> | [Iron Anvil](https://terraria.fandom.com/wiki/Iron_Anvil) | -
- | ![HivenetLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Hivenet/HivenetLegs.png) | [Copper Bar](https://terraria.fandom.com/wiki/Copper_Bar) (10) <br>[Bee Wax](https://terraria.fandom.com/wiki/Bee_Wax) (5) <br>[Wire](https://terraria.fandom.com/wiki/Wire) (3) <br> | [Iron Anvil](https://terraria.fandom.com/wiki/Iron_Anvil) | -
+ | ![HivenetHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Hivenet/HivenetHead.png) | [Copper Bar](https://terraria.wiki.gg/wiki/Copper_Bar) (8) <br>[Bee Wax](https://terraria.wiki.gg/wiki/Bee_Wax) (8) <br>[Wire](https://terraria.wiki.gg/wiki/Wire) (10) <br> | [Iron Anvil](https://terraria.wiki.gg/wiki/Iron_Anvil) | -
+ | ![HivenetBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Hivenet/HivenetBody.png) | [Copper Bar](https://terraria.wiki.gg/wiki/Copper_Bar) (10) <br>[Bee Wax](https://terraria.wiki.gg/wiki/Bee_Wax) (8) <br>[Wire](https://terraria.wiki.gg/wiki/Wire) (5) <br> | [Iron Anvil](https://terraria.wiki.gg/wiki/Iron_Anvil) | -
+ | ![HivenetLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Hivenet/HivenetLegs.png) | [Copper Bar](https://terraria.wiki.gg/wiki/Copper_Bar) (10) <br>[Bee Wax](https://terraria.wiki.gg/wiki/Bee_Wax) (5) <br>[Wire](https://terraria.wiki.gg/wiki/Wire) (3) <br> | [Iron Anvil](https://terraria.wiki.gg/wiki/Iron_Anvil) | -
 
 ---
  | [Previous (Hellwarden)](/Qubus0/JourneyTrend/wiki/Hellwarden) | [Next (IronCore)](/Qubus0/JourneyTrend/wiki/IronCore)

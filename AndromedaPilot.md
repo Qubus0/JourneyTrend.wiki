@@ -15,9 +15,9 @@
 #### Dropped by
  | Part | Entity | Rate
  | :----: | :----: | :----: | 
- | ![AndromedaPilotHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/AndromedaPilot/AndromedaPilotHead.png) | ![Duke Fishron](https://static.wikia.nocookie.net/terraria_gamepedia/images/0/0b/Duke_Fishron.png/revision/latest/scale-to-width-down/194?cb=20180705150806) <br> [Duke Fishron](https://terraria.fandom.com/wiki/Duke_Fishron) | 1 in 3 (0.333%)
- | ![AndromedaPilotBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/AndromedaPilot/AndromedaPilotBody.png) | ![Duke Fishron](https://static.wikia.nocookie.net/terraria_gamepedia/images/0/0b/Duke_Fishron.png/revision/latest/scale-to-width-down/194?cb=20180705150806) <br> [Duke Fishron](https://terraria.fandom.com/wiki/Duke_Fishron) | 1 in 3 (0.333%)
- | ![AndromedaPilotLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/AndromedaPilot/AndromedaPilotLegs.png) | ![Duke Fishron](https://static.wikia.nocookie.net/terraria_gamepedia/images/0/0b/Duke_Fishron.png/revision/latest/scale-to-width-down/194?cb=20180705150806) <br> [Duke Fishron](https://terraria.fandom.com/wiki/Duke_Fishron) | 1 in 3 (0.333%)
+ | ![AndromedaPilotHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/AndromedaPilot/AndromedaPilotHead.png) | ![Duke Fishron](https://static.wikia.nocookie.net/terraria_gamepedia/images/0/0b/Duke_Fishron.png/revision/latest/scale-to-width-down/194?cb=20180705150806) <br> [Duke Fishron](https://terraria.wiki.gg/wiki/Duke_Fishron) | 1 in 3 (0.333%)
+ | ![AndromedaPilotBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/AndromedaPilot/AndromedaPilotBody.png) | ![Duke Fishron](https://static.wikia.nocookie.net/terraria_gamepedia/images/0/0b/Duke_Fishron.png/revision/latest/scale-to-width-down/194?cb=20180705150806) <br> [Duke Fishron](https://terraria.wiki.gg/wiki/Duke_Fishron) | 1 in 3 (0.333%)
+ | ![AndromedaPilotLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/AndromedaPilot/AndromedaPilotLegs.png) | ![Duke Fishron](https://static.wikia.nocookie.net/terraria_gamepedia/images/0/0b/Duke_Fishron.png/revision/latest/scale-to-width-down/194?cb=20180705150806) <br> [Duke Fishron](https://terraria.wiki.gg/wiki/Duke_Fishron) | 1 in 3 (0.333%)
 
 ---
  | [Previous (Wyvernrider)](/Qubus0/JourneyTrend/wiki/Wyvernrider) | [Next (Arcaneexosuit)](/Qubus0/JourneyTrend/wiki/Arcaneexosuit)

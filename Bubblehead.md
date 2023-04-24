@@ -19,9 +19,9 @@
 #### Crafting
  | Part | Ingredients | Crafting Station | Near Liquid
  | :----: | ---- | ---- | ---- | 
- | ![BubbleheadHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Bubblehead/BubbleheadHead.png) | [Fish Bowl](https://terraria.fandom.com/wiki/Fish_Bowl) (1) <br>[Soul of Light](https://terraria.fandom.com/wiki/Soul_of_Light) (1) <br> | [By Hand](https://terraria.fandom.com/By_Hand) | [Water](https://terraria.fandom.com/Water)
- | ![BubbleheadBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Bubblehead/BubbleheadBody.png) | [Bottled Water](https://terraria.fandom.com/wiki/Bottled_Water) (1) <br>[Switch](https://terraria.fandom.com/wiki/Switch) (1) <br>[Soul of Night](https://terraria.fandom.com/wiki/Soul_of_Night) (1) <br>[Wire](https://terraria.fandom.com/wiki/Wire) (20) <br>[Any IronBar](https://terraria.fandom.com/Alternative_crafting_ingredients) (3) <br> | [By Hand](https://terraria.fandom.com/By_Hand) | [Water](https://terraria.fandom.com/Water)
- | ![BubbleheadLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Bubblehead/BubbleheadLegs.png) | [Soul of Night](https://terraria.fandom.com/wiki/Soul_of_Night) (1) <br>[Diamond](https://terraria.fandom.com/wiki/Diamond) (2) <br> | [Mythril Anvil](https://terraria.fandom.com/wiki/Mythril_Anvil) | -
+ | ![BubbleheadHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Bubblehead/BubbleheadHead.png) | [Fish Bowl](https://terraria.wiki.gg/wiki/Fish_Bowl) (1) <br>[Soul of Light](https://terraria.wiki.gg/wiki/Soul_of_Light) (1) <br> | [By Hand](https://terraria.wiki.gg/By_Hand) | [Water](https://terraria.wiki.gg/Water)
+ | ![BubbleheadBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Bubblehead/BubbleheadBody.png) | [Bottled Water](https://terraria.wiki.gg/wiki/Bottled_Water) (1) <br>[Switch](https://terraria.wiki.gg/wiki/Switch) (1) <br>[Soul of Night](https://terraria.wiki.gg/wiki/Soul_of_Night) (1) <br>[Wire](https://terraria.wiki.gg/wiki/Wire) (20) <br>[Any IronBar](https://terraria.wiki.gg/Alternative_crafting_ingredients) (3) <br> | [By Hand](https://terraria.wiki.gg/By_Hand) | [Water](https://terraria.wiki.gg/Water)
+ | ![BubbleheadLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Bubblehead/BubbleheadLegs.png) | [Soul of Night](https://terraria.wiki.gg/wiki/Soul_of_Night) (1) <br>[Diamond](https://terraria.wiki.gg/wiki/Diamond) (2) <br> | [Mythril Anvil](https://terraria.wiki.gg/wiki/Mythril_Anvil) | -
 
 ---
  | [Previous (Brokenhero)](/Qubus0/JourneyTrend/wiki/Brokenhero) | [Next (Containmentsuit)](/Qubus0/JourneyTrend/wiki/Containmentsuit)

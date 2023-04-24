@@ -15,9 +15,9 @@
 #### Crafting
  | Part | Ingredients | Crafting Station | Near Liquid
  | :----: | ---- | ---- | ---- | 
- | ![SeaHunterHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/SeaHunter/SeaHunterHead.png) | [Silk](https://terraria.fandom.com/wiki/Silk) (10) <br>[Shark Fin](https://terraria.fandom.com/wiki/Shark_Fin) (5) <br> | [Loom](https://terraria.fandom.com/wiki/Loom) | -
- | ![SeaHunterBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/SeaHunter/SeaHunterBody.png) | [Silk](https://terraria.fandom.com/wiki/Silk) (15) <br>[Shark Fin](https://terraria.fandom.com/wiki/Shark_Fin) (5) <br> | [Loom](https://terraria.fandom.com/wiki/Loom) | -
- | ![SeaHunterLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/SeaHunter/SeaHunterLegs.png) | [Silk](https://terraria.fandom.com/wiki/Silk) (10) <br>[Shark Fin](https://terraria.fandom.com/wiki/Shark_Fin) (5) <br> | [Loom](https://terraria.fandom.com/wiki/Loom) | -
+ | ![SeaHunterHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/SeaHunter/SeaHunterHead.png) | [Silk](https://terraria.wiki.gg/wiki/Silk) (10) <br>[Shark Fin](https://terraria.wiki.gg/wiki/Shark_Fin) (5) <br> | [Loom](https://terraria.wiki.gg/wiki/Loom) | -
+ | ![SeaHunterBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/SeaHunter/SeaHunterBody.png) | [Silk](https://terraria.wiki.gg/wiki/Silk) (15) <br>[Shark Fin](https://terraria.wiki.gg/wiki/Shark_Fin) (5) <br> | [Loom](https://terraria.wiki.gg/wiki/Loom) | -
+ | ![SeaHunterLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/SeaHunter/SeaHunterLegs.png) | [Silk](https://terraria.wiki.gg/wiki/Silk) (10) <br>[Shark Fin](https://terraria.wiki.gg/wiki/Shark_Fin) (5) <br> | [Loom](https://terraria.wiki.gg/wiki/Loom) | -
 
 ---
  | [Previous (Seabuckthorntea)](/Qubus0/JourneyTrend/wiki/Seabuckthorntea) | [Next (Shadowfiend)](/Qubus0/JourneyTrend/wiki/Shadowfiend)

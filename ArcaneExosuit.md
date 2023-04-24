@@ -15,9 +15,9 @@
 #### Bought
  | Part | NPC | Price
  | :----: | :----: | ---- | 
- | ![ArcaneExosuitHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/ArcaneExosuit/ArcaneExosuitHead.png) | ![Witch Doctor](https://static.wikia.nocookie.net/terraria_gamepedia/images/a/ac/Witch_Doctor.png/revision/latest/scale-to-width-down/46?cb=20170108122024) <br> [Witch Doctor](https://terraria.fandom.com/wiki/Witch_Doctor) | 5![Gold](images/coins/gold.png) 
- | ![ArcaneExosuitBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/ArcaneExosuit/ArcaneExosuitBody.png) | ![Witch Doctor](https://static.wikia.nocookie.net/terraria_gamepedia/images/a/ac/Witch_Doctor.png/revision/latest/scale-to-width-down/46?cb=20170108122024) <br> [Witch Doctor](https://terraria.fandom.com/wiki/Witch_Doctor) | 5![Gold](images/coins/gold.png) 
- | ![ArcaneExosuitLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/ArcaneExosuit/ArcaneExosuitLegs.png) | ![Witch Doctor](https://static.wikia.nocookie.net/terraria_gamepedia/images/a/ac/Witch_Doctor.png/revision/latest/scale-to-width-down/46?cb=20170108122024) <br> [Witch Doctor](https://terraria.fandom.com/wiki/Witch_Doctor) | 5![Gold](images/coins/gold.png) 
+ | ![ArcaneExosuitHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/ArcaneExosuit/ArcaneExosuitHead.png) | ![Witch Doctor](https://static.wikia.nocookie.net/terraria_gamepedia/images/a/ac/Witch_Doctor.png/revision/latest/scale-to-width-down/46?cb=20170108122024) <br> [Witch Doctor](https://terraria.wiki.gg/wiki/Witch_Doctor) | 5![Gold](images/coins/gold.png) 
+ | ![ArcaneExosuitBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/ArcaneExosuit/ArcaneExosuitBody.png) | ![Witch Doctor](https://static.wikia.nocookie.net/terraria_gamepedia/images/a/ac/Witch_Doctor.png/revision/latest/scale-to-width-down/46?cb=20170108122024) <br> [Witch Doctor](https://terraria.wiki.gg/wiki/Witch_Doctor) | 5![Gold](images/coins/gold.png) 
+ | ![ArcaneExosuitLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/ArcaneExosuit/ArcaneExosuitLegs.png) | ![Witch Doctor](https://static.wikia.nocookie.net/terraria_gamepedia/images/a/ac/Witch_Doctor.png/revision/latest/scale-to-width-down/46?cb=20170108122024) <br> [Witch Doctor](https://terraria.wiki.gg/wiki/Witch_Doctor) | 5![Gold](images/coins/gold.png) 
 
 ---
  | [Previous (Andromedapilot)](/Qubus0/JourneyTrend/wiki/Andromedapilot) | [Next (Birdie)](/Qubus0/JourneyTrend/wiki/Birdie)

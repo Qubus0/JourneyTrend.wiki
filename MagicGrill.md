@@ -15,9 +15,9 @@
 #### Dropped by
  | Part | Entity | Rate
  | :----: | :----: | :----: | 
- | ![MagicGrillHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/MagicGrill/MagicGrillHead.png) | ![Duke Fishron](https://static.wikia.nocookie.net/terraria_gamepedia/images/0/0b/Duke_Fishron.png/revision/latest/scale-to-width-down/194?cb=20180705150806) <br> [Duke Fishron](https://terraria.fandom.com/wiki/Duke_Fishron) | 1 in 10 (10%)
- | ![MagicGrillBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/MagicGrill/MagicGrillBody.png) | ![Duke Fishron](https://static.wikia.nocookie.net/terraria_gamepedia/images/0/0b/Duke_Fishron.png/revision/latest/scale-to-width-down/194?cb=20180705150806) <br> [Duke Fishron](https://terraria.fandom.com/wiki/Duke_Fishron) | 1 in 10 (10%)
- | ![MagicGrillLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/MagicGrill/MagicGrillLegs.png) | ![Duke Fishron](https://static.wikia.nocookie.net/terraria_gamepedia/images/0/0b/Duke_Fishron.png/revision/latest/scale-to-width-down/194?cb=20180705150806) <br> [Duke Fishron](https://terraria.fandom.com/wiki/Duke_Fishron) | 1 in 10 (10%)
+ | ![MagicGrillHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/MagicGrill/MagicGrillHead.png) | ![Duke Fishron](https://static.wikia.nocookie.net/terraria_gamepedia/images/0/0b/Duke_Fishron.png/revision/latest/scale-to-width-down/194?cb=20180705150806) <br> [Duke Fishron](https://terraria.wiki.gg/wiki/Duke_Fishron) | 1 in 10 (10%)
+ | ![MagicGrillBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/MagicGrill/MagicGrillBody.png) | ![Duke Fishron](https://static.wikia.nocookie.net/terraria_gamepedia/images/0/0b/Duke_Fishron.png/revision/latest/scale-to-width-down/194?cb=20180705150806) <br> [Duke Fishron](https://terraria.wiki.gg/wiki/Duke_Fishron) | 1 in 10 (10%)
+ | ![MagicGrillLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/MagicGrill/MagicGrillLegs.png) | ![Duke Fishron](https://static.wikia.nocookie.net/terraria_gamepedia/images/0/0b/Duke_Fishron.png/revision/latest/scale-to-width-down/194?cb=20180705150806) <br> [Duke Fishron](https://terraria.wiki.gg/wiki/Duke_Fishron) | 1 in 10 (10%)
 
 ---
  | [Previous (Kuijia)](/Qubus0/JourneyTrend/wiki/Kuijia) | [Next (Mothron)](/Qubus0/JourneyTrend/wiki/Mothron)

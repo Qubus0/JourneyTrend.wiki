@@ -15,9 +15,9 @@
 #### Dropped by
  | Part | Entity | Rate
  | :----: | :----: | :----: | 
- | ![MothronHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Mothron/MothronHead.png) | ![Mothron](https://static.wikia.nocookie.net/terraria_gamepedia/images/1/1a/Mothron.png/revision/latest/scale-to-width-down/130?cb=20150629182437) <br> [Mothron](https://terraria.fandom.com/wiki/Mothron) | 3 in 25 (12%)
- | ![MothronBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Mothron/MothronBody.png) | ![Mothron](https://static.wikia.nocookie.net/terraria_gamepedia/images/1/1a/Mothron.png/revision/latest/scale-to-width-down/130?cb=20150629182437) <br> [Mothron](https://terraria.fandom.com/wiki/Mothron) | 3 in 25 (12%)
- | ![MothronLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Mothron/MothronLegs.png) | ![Mothron](https://static.wikia.nocookie.net/terraria_gamepedia/images/1/1a/Mothron.png/revision/latest/scale-to-width-down/130?cb=20150629182437) <br> [Mothron](https://terraria.fandom.com/wiki/Mothron) | 3 in 25 (12%)
+ | ![MothronHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Mothron/MothronHead.png) | ![Mothron](https://static.wikia.nocookie.net/terraria_gamepedia/images/1/1a/Mothron.png/revision/latest/scale-to-width-down/130?cb=20150629182437) <br> [Mothron](https://terraria.wiki.gg/wiki/Mothron) | 3 in 25 (12%)
+ | ![MothronBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Mothron/MothronBody.png) | ![Mothron](https://static.wikia.nocookie.net/terraria_gamepedia/images/1/1a/Mothron.png/revision/latest/scale-to-width-down/130?cb=20150629182437) <br> [Mothron](https://terraria.wiki.gg/wiki/Mothron) | 3 in 25 (12%)
+ | ![MothronLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Mothron/MothronLegs.png) | ![Mothron](https://static.wikia.nocookie.net/terraria_gamepedia/images/1/1a/Mothron.png/revision/latest/scale-to-width-down/130?cb=20150629182437) <br> [Mothron](https://terraria.wiki.gg/wiki/Mothron) | 3 in 25 (12%)
 
 ---
  | [Previous (Magicgrill)](/Qubus0/JourneyTrend/wiki/Magicgrill) | [Next (Mushroomalchemist)](/Qubus0/JourneyTrend/wiki/Mushroomalchemist)
