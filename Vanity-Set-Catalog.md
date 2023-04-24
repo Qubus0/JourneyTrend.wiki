@@ -1,52 +1,52 @@
- |   | Set Name
- | :----: | ---- | 
- | ![AndromedaPilotHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/AndromedaPilot/AndromedaPilotHead.png) | [AndromedaPilot](/Qubus0/JourneyTrend/wiki/AndromedaPilot)
- | ![ArcaneExosuitHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/ArcaneExosuit/ArcaneExosuitHead.png) | [ArcaneExosuit](/Qubus0/JourneyTrend/wiki/ArcaneExosuit)
- | ![BirdieHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Birdie/BirdieHead.png) | [Birdie](/Qubus0/JourneyTrend/wiki/Birdie)
- | ![BountyHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Bounty/BountyHead.png) | [Bounty](/Qubus0/JourneyTrend/wiki/Bounty)
- | ![BrokenHeroHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/BrokenHero/BrokenHeroHead.png) | [BrokenHero](/Qubus0/JourneyTrend/wiki/BrokenHero)
- | ![BubbleheadHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Bubblehead/BubbleheadHead.png) | [Bubblehead](/Qubus0/JourneyTrend/wiki/Bubblehead)
- | ![ContainmentSuitHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/ContainmentSuit/ContainmentSuitHead.png) | [ContainmentSuit](/Qubus0/JourneyTrend/wiki/ContainmentSuit)
- | ![CosmicTerrorHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/CosmicTerror/CosmicTerrorHead.png) | [CosmicTerror](/Qubus0/JourneyTrend/wiki/CosmicTerror)
- | ![CrystalLegacyHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/CrystalLegacy/CrystalLegacyHead.png) | [CrystalLegacy](/Qubus0/JourneyTrend/wiki/CrystalLegacy)
- | ![CyberAngelHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/CyberAngel/CyberAngelHead.png) | [CyberAngel](/Qubus0/JourneyTrend/wiki/CyberAngel)
- | ![DeepDiverHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/DeepDiver/DeepDiverHead.png) | [DeepDiver](/Qubus0/JourneyTrend/wiki/DeepDiver)
- | ![DraugrHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Draugr/DraugrHead.png) | [Draugr](/Qubus0/JourneyTrend/wiki/Draugr)
- | ![DualityHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Duality/DualityHead.png) | [Duality](/Qubus0/JourneyTrend/wiki/Duality)
- | ![ForestDruidHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/ForestDruid/ForestDruidHead.png) | [ForestDruid](/Qubus0/JourneyTrend/wiki/ForestDruid)
- | ![GraniteHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Granite/GraniteHead.png) | [Granite](/Qubus0/JourneyTrend/wiki/Granite)
- | ![GridHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Grid/GridHead.png) | [Grid](/Qubus0/JourneyTrend/wiki/Grid)
- | ![HellWardenHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/HellWarden/HellWardenHead.png) | [HellWarden](/Qubus0/JourneyTrend/wiki/HellWarden)
- | ![HivenetHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Hivenet/HivenetHead.png) | [Hivenet](/Qubus0/JourneyTrend/wiki/Hivenet)
- | ![IronCoreHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/IronCore/IronCoreHead.png) | [IronCore](/Qubus0/JourneyTrend/wiki/IronCore)
- | ![JourneymanHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Journeyman/JourneymanHead.png) | [Journeyman](/Qubus0/JourneyTrend/wiki/Journeyman)
- | ![KingfisherHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Kingfisher/KingfisherHead.png) | [Kingfisher](/Qubus0/JourneyTrend/wiki/Kingfisher)
- | ![KnightOfJudgementHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/KnightOfJudgement/KnightOfJudgementHead.png) | [KnightOfJudgement](/Qubus0/JourneyTrend/wiki/KnightOfJudgement)
- | ![KnightwalkerHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Knightwalker/KnightwalkerHead.png) | [Knightwalker](/Qubus0/JourneyTrend/wiki/Knightwalker)
- | ![KuijiaHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Kuijia/KuijiaHead.png) | [Kuijia](/Qubus0/JourneyTrend/wiki/Kuijia)
- | ![MagicGrillHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/MagicGrill/MagicGrillHead.png) | [MagicGrill](/Qubus0/JourneyTrend/wiki/MagicGrill)
- | ![MothronHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Mothron/MothronHead.png) | [Mothron](/Qubus0/JourneyTrend/wiki/Mothron)
- | ![MushroomAlchemistHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/MushroomAlchemist/MushroomAlchemistHead.png) | [MushroomAlchemist](/Qubus0/JourneyTrend/wiki/MushroomAlchemist)
- | ![NexusHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Nexus/NexusHead.png) | [Nexus](/Qubus0/JourneyTrend/wiki/Nexus)
- | ![NightlightHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Nightlight/NightlightHead.png) | [Nightlight](/Qubus0/JourneyTrend/wiki/Nightlight)
- | ![NineTailedFoxHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/NineTailedFox/NineTailedFoxHead.png) | [NineTailedFox](/Qubus0/JourneyTrend/wiki/NineTailedFox)
- | ![PilotHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Pilot/PilotHead.png) | [Pilot](/Qubus0/JourneyTrend/wiki/Pilot)
- | ![PlanetaryHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Planetary/PlanetaryHead.png) | [Planetary](/Qubus0/JourneyTrend/wiki/Planetary)
- | ![PoweredPanoplyHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/PoweredPanoply/PoweredPanoplyHead.png) | [PoweredPanoply](/Qubus0/JourneyTrend/wiki/PoweredPanoply)
- | ![RookieHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Rookie/RookieHead.png) | [Rookie](/Qubus0/JourneyTrend/wiki/Rookie)
- | ![SeaBuckthornTeaHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/SeaBuckthornTea/SeaBuckthornTeaHead.png) | [SeaBuckthornTea](/Qubus0/JourneyTrend/wiki/SeaBuckthornTea)
- | ![SeaHunterHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/SeaHunter/SeaHunterHead.png) | [SeaHunter](/Qubus0/JourneyTrend/wiki/SeaHunter)
- | ![ShadowFiendHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/ShadowFiend/ShadowFiendHead.png) | [ShadowFiend](/Qubus0/JourneyTrend/wiki/ShadowFiend)
- | ![ShadowSpellHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/ShadowSpell/ShadowSpellHead.png) | [ShadowSpell](/Qubus0/JourneyTrend/wiki/ShadowSpell)
- | ![SharkHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Shark/SharkHead.png) | [Shark](/Qubus0/JourneyTrend/wiki/Shark)
- | ![ShootsatonHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Shootsaton/ShootsatonHead.png) | [Shootsaton](/Qubus0/JourneyTrend/wiki/Shootsaton)
- | ![StarlightDreamHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/StarlightDream/StarlightDreamHead.png) | [StarlightDream](/Qubus0/JourneyTrend/wiki/StarlightDream)
- | ![StormConquerorHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/StormConqueror/StormConquerorHead.png) | [StormConqueror](/Qubus0/JourneyTrend/wiki/StormConqueror)
- | ![SwampHorrorHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/SwampHorror/SwampHorrorHead.png) | [SwampHorror](/Qubus0/JourneyTrend/wiki/SwampHorror)
- | ![TerraHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Terra/TerraHead.png) | [Terra](/Qubus0/JourneyTrend/wiki/Terra)
- | ![TravellerHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Traveller/TravellerHead.png) | [Traveller](/Qubus0/JourneyTrend/wiki/Traveller)
- | ![TreesuitHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Treesuit/TreesuitHead.png) | [Treesuit](/Qubus0/JourneyTrend/wiki/Treesuit)
- | ![WitchsVoidHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/WitchsVoid/WitchsVoidHead.png) | [WitchsVoid](/Qubus0/JourneyTrend/wiki/WitchsVoid)
- | ![WyvernRiderHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/WyvernRider/WyvernRiderHead.png) | [WyvernRider](/Qubus0/JourneyTrend/wiki/WyvernRider)
- |  | 
- | 49 | Vanity sets in total
+ |                                                                                                                     | Set Name                                                         |
+  |:-------------------------------------------------------------------------------------------------------------------:|------------------------------------------------------------------| 
+ |     ![AndromedaPilotHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/AndromedaPilot/AndromedaPilotHead.png)      | [AndromedaPilot](/Qubus0/JourneyTrend/wiki/AndromedaPilot)       |
+ |       ![ArcaneExosuitHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/ArcaneExosuit/ArcaneExosuitHead.png)       | [ArcaneExosuit](/Qubus0/JourneyTrend/wiki/ArcaneExosuit)         |
+ |                 ![BirdieHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Birdie/BirdieHead.png)                  | [Birdie](/Qubus0/JourneyTrend/wiki/Birdie)                       |
+ |                 ![BountyHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Bounty/BountyHead.png)                  | [Bounty](/Qubus0/JourneyTrend/wiki/Bounty)                       |
+ |           ![BrokenHeroHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/BrokenHero/BrokenHeroHead.png)            | [BrokenHero](/Qubus0/JourneyTrend/wiki/BrokenHero)               |
+ |           ![BubbleheadHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Bubblehead/BubbleheadHead.png)            | [Bubblehead](/Qubus0/JourneyTrend/wiki/Bubblehead)               |
+ |    ![ContainmentSuitHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/ContainmentSuit/ContainmentSuitHead.png)    | [ContainmentSuit](/Qubus0/JourneyTrend/wiki/ContainmentSuit)     |
+ |        ![CosmicTerrorHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/CosmicTerror/CosmicTerrorHead.png)         | [CosmicTerror](/Qubus0/JourneyTrend/wiki/CosmicTerror)           |
+ |       ![CrystalLegacyHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/CrystalLegacy/CrystalLegacyHead.png)       | [CrystalLegacy](/Qubus0/JourneyTrend/wiki/CrystalLegacy)         |
+ |           ![CyberAngelHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/CyberAngel/CyberAngelHead.png)            | [CyberAngel](/Qubus0/JourneyTrend/wiki/CyberAngel)               |
+ |             ![DeepDiverHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/DeepDiver/DeepDiverHead.png)             | [DeepDiver](/Qubus0/JourneyTrend/wiki/DeepDiver)                 |
+ |                 ![DraugrHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Draugr/DraugrHead.png)                  | [Draugr](/Qubus0/JourneyTrend/wiki/Draugr)                       |
+ |                ![DualityHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Duality/DualityHead.png)                | [Duality](/Qubus0/JourneyTrend/wiki/Duality)                     |
+ |          ![ForestDruidHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/ForestDruid/ForestDruidHead.png)          | [ForestDruid](/Qubus0/JourneyTrend/wiki/ForestDruid)             |
+ |                ![GraniteHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Granite/GraniteHead.png)                | [Granite](/Qubus0/JourneyTrend/wiki/Granite)                     |
+ |                    ![GridHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Grid/GridHead.png)                     | [Grid](/Qubus0/JourneyTrend/wiki/Grid)                           |
+ |           ![HellWardenHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/HellWarden/HellWardenHead.png)            | [HellWarden](/Qubus0/JourneyTrend/wiki/HellWarden)               |
+ |                ![HivenetHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Hivenet/HivenetHead.png)                | [Hivenet](/Qubus0/JourneyTrend/wiki/Hivenet)                     |
+ |              ![IronCoreHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/IronCore/IronCoreHead.png)               | [IronCore](/Qubus0/JourneyTrend/wiki/IronCore)                   |
+ |           ![JourneymanHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Journeyman/JourneymanHead.png)            | [Journeyman](/Qubus0/JourneyTrend/wiki/Journeyman)               |
+ |           ![KingfisherHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Kingfisher/KingfisherHead.png)            | [Kingfisher](/Qubus0/JourneyTrend/wiki/Kingfisher)               |
+ | ![KnightOfJudgementHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/KnightOfJudgement/KnightOfJudgementHead.png) | [KnightOfJudgement](/Qubus0/JourneyTrend/wiki/KnightOfJudgement) |
+ |        ![KnightwalkerHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Knightwalker/KnightwalkerHead.png)         | [Knightwalker](/Qubus0/JourneyTrend/wiki/Knightwalker)           |
+ |                 ![KuijiaHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Kuijia/KuijiaHead.png)                  | [Kuijia](/Qubus0/JourneyTrend/wiki/Kuijia)                       |
+ |           ![MagicGrillHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/MagicGrill/MagicGrillHead.png)            | [MagicGrill](/Qubus0/JourneyTrend/wiki/MagicGrill)               |
+ |                ![MothronHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Mothron/MothronHead.png)                | [Mothron](/Qubus0/JourneyTrend/wiki/Mothron)                     |
+ | ![MushroomAlchemistHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/MushroomAlchemist/MushroomAlchemistHead.png) | [MushroomAlchemist](/Qubus0/JourneyTrend/wiki/MushroomAlchemist) |
+ |                   ![NexusHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Nexus/NexusHead.png)                   | [Nexus](/Qubus0/JourneyTrend/wiki/Nexus)                         |
+ |           ![NightlightHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Nightlight/NightlightHead.png)            | [Nightlight](/Qubus0/JourneyTrend/wiki/Nightlight)               |
+ |       ![NineTailedFoxHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/NineTailedFox/NineTailedFoxHead.png)       | [NineTailedFox](/Qubus0/JourneyTrend/wiki/NineTailedFox)         |
+ |                   ![PilotHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Pilot/PilotHead.png)                   | [Pilot](/Qubus0/JourneyTrend/wiki/Pilot)                         |
+ |             ![PlanetaryHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Planetary/PlanetaryHead.png)             | [Planetary](/Qubus0/JourneyTrend/wiki/Planetary)                 |
+ |     ![PoweredPanoplyHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/PoweredPanoply/PoweredPanoplyHead.png)      | [PoweredPanoply](/Qubus0/JourneyTrend/wiki/PoweredPanoply)       |
+ |                 ![RookieHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Rookie/RookieHead.png)                  | [Rookie](/Qubus0/JourneyTrend/wiki/Rookie)                       |
+ |    ![SeaBuckthornTeaHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/SeaBuckthornTea/SeaBuckthornTeaHead.png)    | [SeaBuckthornTea](/Qubus0/JourneyTrend/wiki/SeaBuckthornTea)     |
+ |             ![SeaHunterHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/SeaHunter/SeaHunterHead.png)             | [SeaHunter](/Qubus0/JourneyTrend/wiki/SeaHunter)                 |
+ |          ![ShadowFiendHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/ShadowFiend/ShadowFiendHead.png)          | [ShadowFiend](/Qubus0/JourneyTrend/wiki/ShadowFiend)             |
+ |          ![ShadowSpellHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/ShadowSpell/ShadowSpellHead.png)          | [ShadowSpell](/Qubus0/JourneyTrend/wiki/ShadowSpell)             |
+ |                   ![SharkHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Shark/SharkHead.png)                   | [Shark](/Qubus0/JourneyTrend/wiki/Shark)                         |
+ |           ![ShootsatonHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Shootsaton/ShootsatonHead.png)            | [Shootsaton](/Qubus0/JourneyTrend/wiki/Shootsaton)               |
+ |     ![StarlightDreamHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/StarlightDream/StarlightDreamHead.png)      | [StarlightDream](/Qubus0/JourneyTrend/wiki/StarlightDream)       |
+ |     ![StormConquerorHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/StormConqueror/StormConquerorHead.png)      | [StormConqueror](/Qubus0/JourneyTrend/wiki/StormConqueror)       |
+ |          ![SwampHorrorHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/SwampHorror/SwampHorrorHead.png)          | [SwampHorror](/Qubus0/JourneyTrend/wiki/SwampHorror)             |
+ |                   ![TerraHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Terra/TerraHead.png)                   | [Terra](/Qubus0/JourneyTrend/wiki/Terra)                         |
+ |             ![TravellerHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Traveller/TravellerHead.png)             | [Traveller](/Qubus0/JourneyTrend/wiki/Traveller)                 |
+ |              ![TreesuitHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Treesuit/TreesuitHead.png)               | [Treesuit](/Qubus0/JourneyTrend/wiki/Treesuit)                   |
+ |           ![WitchsVoidHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/WitchsVoid/WitchsVoidHead.png)            | [WitchsVoid](/Qubus0/JourneyTrend/wiki/WitchsVoid)               |
+ |          ![WyvernRiderHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/WyvernRider/WyvernRiderHead.png)          | [WyvernRider](/Qubus0/JourneyTrend/wiki/WyvernRider)             |
+ |                                                                                                                     |                                                                  |
+ |                                                         49                                                          | Vanity sets in total                                             |
