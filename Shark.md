@@ -15,9 +15,9 @@
 #### Dropped by
  | Part | Entity | Rate
  | :----: | :----: | :----: | 
- | ![SharkHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Shark/SharkHead.png) | ![Shark](https://static.wikia.nocookie.net/terraria_gamepedia/images/1/14/Shark.png/revision/latest/scale-to-width-down/108?cb=20170420104945) <br> [Shark](https://terraria.fandom.com/wiki/Shark) | 3 in 100 (0.03%) (single item drop) 
- | ![SharkBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Shark/SharkBody.png) | ![Shark](https://static.wikia.nocookie.net/terraria_gamepedia/images/1/14/Shark.png/revision/latest/scale-to-width-down/108?cb=20170420104945) <br> [Shark](https://terraria.fandom.com/wiki/Shark) | 3 in 100 (0.03%) (single item drop) 
- | ![SharkLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Shark/SharkLegs.png) | ![Shark](https://static.wikia.nocookie.net/terraria_gamepedia/images/1/14/Shark.png/revision/latest/scale-to-width-down/108?cb=20170420104945) <br> [Shark](https://terraria.fandom.com/wiki/Shark) | 3 in 100 (0.03%) (single item drop) 
+ | ![SharkHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Shark/SharkHead.png) | ![Shark](https://static.wikia.nocookie.net/terraria_gamepedia/images/1/14/Shark.png/revision/latest/scale-to-width-down/108?cb=20170420104945) <br> [Shark](https://terraria.fandom.com/wiki/Shark) | 3 in 100 (3%) (single item drop) 
+ | ![SharkBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Shark/SharkBody.png) | ![Shark](https://static.wikia.nocookie.net/terraria_gamepedia/images/1/14/Shark.png/revision/latest/scale-to-width-down/108?cb=20170420104945) <br> [Shark](https://terraria.fandom.com/wiki/Shark) | 3 in 100 (3%) (single item drop) 
+ | ![SharkLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Shark/SharkLegs.png) | ![Shark](https://static.wikia.nocookie.net/terraria_gamepedia/images/1/14/Shark.png/revision/latest/scale-to-width-down/108?cb=20170420104945) <br> [Shark](https://terraria.fandom.com/wiki/Shark) | 3 in 100 (3%) (single item drop) 
 
 ---
  | [Previous (Shadowspell)](/Qubus0/JourneyTrend/wiki/Shadowspell) | [Next (Shootsaton)](/Qubus0/JourneyTrend/wiki/Shootsaton)

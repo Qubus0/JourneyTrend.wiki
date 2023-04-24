@@ -15,9 +15,9 @@
 #### Dropped by
  | Part | Entity | Rate
  | :----: | :----: | :----: | 
- | ![KingfisherHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Kingfisher/KingfisherHead.png) | ![Blue Jay](https://static.wikia.nocookie.net/terraria_gamepedia/images/8/87/Blue_Jay.png/revision/latest/scale-to-width-down/22?cb=20200516195317) <br> [Blue Jay](https://terraria.fandom.com/wiki/Birds) | 1 in 200 (0.005%) (single item drop) 
- | ![KingfisherBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Kingfisher/KingfisherBody.png) | ![Blue Jay](https://static.wikia.nocookie.net/terraria_gamepedia/images/8/87/Blue_Jay.png/revision/latest/scale-to-width-down/22?cb=20200516195317) <br> [Blue Jay](https://terraria.fandom.com/wiki/Birds) | 1 in 200 (0.005%) (single item drop) 
- | ![KingfisherLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Kingfisher/KingfisherLegs.png) | ![Blue Jay](https://static.wikia.nocookie.net/terraria_gamepedia/images/8/87/Blue_Jay.png/revision/latest/scale-to-width-down/22?cb=20200516195317) <br> [Blue Jay](https://terraria.fandom.com/wiki/Birds) | 1 in 200 (0.005%) (single item drop) 
+ | ![KingfisherHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Kingfisher/KingfisherHead.png) | ![Blue Jay](https://static.wikia.nocookie.net/terraria_gamepedia/images/8/87/Blue_Jay.png/revision/latest/scale-to-width-down/22?cb=20200516195317) <br> [Blue Jay](https://terraria.fandom.com/wiki/Birds) | 1 in 200 (0.5%) (single item drop) 
+ | ![KingfisherBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Kingfisher/KingfisherBody.png) | ![Blue Jay](https://static.wikia.nocookie.net/terraria_gamepedia/images/8/87/Blue_Jay.png/revision/latest/scale-to-width-down/22?cb=20200516195317) <br> [Blue Jay](https://terraria.fandom.com/wiki/Birds) | 1 in 200 (0.5%) (single item drop) 
+ | ![KingfisherLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Kingfisher/KingfisherLegs.png) | ![Blue Jay](https://static.wikia.nocookie.net/terraria_gamepedia/images/8/87/Blue_Jay.png/revision/latest/scale-to-width-down/22?cb=20200516195317) <br> [Blue Jay](https://terraria.fandom.com/wiki/Birds) | 1 in 200 (0.5%) (single item drop) 
 
 ---
  | [Previous (Journeyman)](/Qubus0/JourneyTrend/wiki/Journeyman) | [Next (Knightofjudgement)](/Qubus0/JourneyTrend/wiki/Knightofjudgement)
