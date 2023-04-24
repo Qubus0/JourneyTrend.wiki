@@ -8,7 +8,6 @@
  | ---- | :----: | ---- | 
  | Pilot's Cap | ![PilotHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Pilot/PilotHead.png) | Still some wyvern saliva in the goggles, <br> but otherwise surprisingly intact. <br> 
  | Pilot's Jumpsuit | ![PilotBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Pilot/PilotBody.png) | Parachute not included. <br> 
- | - | ![PilotLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Pilot/PilotLegs.png) | -
  | Pilot Bag | ![PilotBag](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Pilot/PilotBag.png) | Spriting assisted by Faskeon <br> 
 
 ### Obtaining
