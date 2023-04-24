@@ -12,6 +12,13 @@
  | The Traveller's Bag |  ![TravellerBag](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Traveller/TravellerBag.png)  | Spriting assisted by VaeloroK <br> |
 
 ### Obtaining
+#### Special
+
+|                                            Part                                             |            Obtaining            |
+|:-------------------------------------------------------------------------------------------:|:-------------------------------:|
+| ![TravellerHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Traveller/TravellerHead.png) | Comes with every new character. |
+| ![TravellerBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Traveller/TravellerBody.png) | Comes with every new character. |
+| ![TravellerLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Traveller/TravellerLegs.png) | Comes with every new character. |
 
 ---
  | [Previous (Terra)](/Qubus0/JourneyTrend/wiki/Terra) | [Next (Treesuit)](/Qubus0/JourneyTrend/wiki/Treesuit) |
