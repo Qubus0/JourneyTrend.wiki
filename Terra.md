@@ -1,7 +1,7 @@
 # Terra
- |                           ![Terra](images/Terra.png)                            |
-  |:-------------------------------------------------------------------------------:| 
- | `Made by TerraKingCole614` <br> Spriting assisted by Chan, Lotaru and Cakeboiii |
+ |                          ![Terra](images/Terra.png)                           |
+  |:-----------------------------------------------------------------------------:| 
+ | `Made by TerraQueenCole` <br> Spriting assisted by Chan, Lotaru and Cakeboiii |
 
 ## Set
  | Name             |                                                                                 | Tooltip                                                                                                                                 |
