@@ -13,10 +13,10 @@
 
 ### Obtaining
 #### Dropped by
- |                                             Part                                             |                                                                                                          Entity                                                                                                           |     Rate     |
-  |:--------------------------------------------------------------------------------------------:|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:------------:| 
- | ![WitchsVoidBag](/Qubus0/JourneyTrend/blob/master/Items/Vanity/WitchsVoid/WitchsVoidBag.png) | ![Corrupt Mimic](https://static.wikia.nocookie.net/terraria_gamepedia/images/9/9c/Corrupt_Mimic2.png/revision/latest/scale-to-width-down/56?cb=20150723182451) <br> [Corrupt Mimic](https://terraria.wiki.gg/wiki/Mimics) | 1 in 20 (5%) |
- | ![WitchsVoidBag](/Qubus0/JourneyTrend/blob/master/Items/Vanity/WitchsVoid/WitchsVoidBag.png) | ![Crimson Mimic](https://static.wikia.nocookie.net/terraria_gamepedia/images/d/da/Crimson_Mimic2.png/revision/latest/scale-to-width-down/52?cb=20150723182523) <br> [Crimson Mimic](https://terraria.wiki.gg/wiki/Mimics) | 1 in 20 (5%) |
+ |                                             Part                                             |                                                                Entity                                                                |     Rate     |
+  |:--------------------------------------------------------------------------------------------:|:------------------------------------------------------------------------------------------------------------------------------------:|:------------:| 
+ | ![WitchsVoidBag](/Qubus0/JourneyTrend/blob/master/Items/Vanity/WitchsVoid/WitchsVoidBag.png) | ![Corrupt Mimic](https://terraria.wiki.gg/images/9/9c/Corrupt_Mimic2.png) <br> [Corrupt Mimic](https://terraria.wiki.gg/wiki/Mimics) | 1 in 20 (5%) |
+ | ![WitchsVoidBag](/Qubus0/JourneyTrend/blob/master/Items/Vanity/WitchsVoid/WitchsVoidBag.png) | ![Crimson Mimic](https://terraria.wiki.gg/images/d/da/Crimson_Mimic2.png) <br> [Crimson Mimic](https://terraria.wiki.gg/wiki/Mimics) | 1 in 20 (5%) |
 
 ---
  | [Previous (Treesuit)](/Qubus0/JourneyTrend/wiki/Treesuit) | [Next (Wyvernrider)](/Qubus0/JourneyTrend/wiki/Wyvernrider) |

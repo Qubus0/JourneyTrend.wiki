@@ -13,9 +13,9 @@
 
 ### Obtaining
 #### Dropped by
- |                                             Part                                             |                                                                                                       Entity                                                                                                        |     Rate     |
-  |:--------------------------------------------------------------------------------------------:|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:------------:| 
- | ![ShootsatonBag](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Shootsaton/ShootsatonBag.png) | ![Tavernkeep](https://static.wikia.nocookie.net/terraria_gamepedia/images/8/81/Tavernkeep.png/revision/latest/scale-to-width-down/32?cb=20161115191006) <br> [Tavernkeep](https://terraria.wiki.gg/wiki/Tavernkeep) | 1 in 4 (25%) |
+ |                                             Part                                             |                                                             Entity                                                             |     Rate     |
+  |:--------------------------------------------------------------------------------------------:|:------------------------------------------------------------------------------------------------------------------------------:|:------------:| 
+ | ![ShootsatonBag](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Shootsaton/ShootsatonBag.png) | ![Tavernkeep](https://terraria.wiki.gg/images/8/81/Tavernkeep.png) <br> [Tavernkeep](https://terraria.wiki.gg/wiki/Tavernkeep) | 1 in 4 (25%) |
 
 ---
  | [Previous (Shark)](/Qubus0/JourneyTrend/wiki/Shark) | [Next (Starlightdream)](/Qubus0/JourneyTrend/wiki/Starlightdream) |

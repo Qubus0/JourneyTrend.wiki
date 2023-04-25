@@ -1,7 +1,7 @@
 # The Sewing Machine
  | ![Sewing Machine](images/SewingMachine.png) |
   |:-------------------------------------------:| 
- | Try yourself at the job of a tailor here.   |
+ |  Try yourself at the job of a tailor here.  |
 
 ### Crafting
 
