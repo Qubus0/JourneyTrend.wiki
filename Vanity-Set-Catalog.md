@@ -3,7 +3,7 @@
  |     ![AndromedaPilotHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/AndromedaPilot/AndromedaPilotHead.png)      | [AndromedaPilot](/Qubus0/JourneyTrend/wiki/AndromedaPilot)       |
  |       ![ArcaneExosuitHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/ArcaneExosuit/ArcaneExosuitHead.png)       | [ArcaneExosuit](/Qubus0/JourneyTrend/wiki/ArcaneExosuit)         |
  |                 ![BirdieHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Birdie/BirdieHead.png)                  | [Birdie](/Qubus0/JourneyTrend/wiki/Birdie)                       |
- |                 ![BountyHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Bounty/BountyHead.png)                  | [Bounty](/Qubus0/JourneyTrend/wiki/Bounty)                       |
+ |                 ![BountyHunterHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/BountyHunter/BountyHunterHead.png)                  | [Bounty](/Qubus0/JourneyTrend/wiki/Bounty)                       |
  |           ![BrokenHeroHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/BrokenHero/BrokenHeroHead.png)            | [BrokenHero](/Qubus0/JourneyTrend/wiki/BrokenHero)               |
  |           ![BubbleheadHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Bubblehead/BubbleheadHead.png)            | [Bubblehead](/Qubus0/JourneyTrend/wiki/Bubblehead)               |
  |    ![ContainmentSuitHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/ContainmentSuit/ContainmentSuitHead.png)    | [ContainmentSuit](/Qubus0/JourneyTrend/wiki/ContainmentSuit)     |
