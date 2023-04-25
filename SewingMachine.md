@@ -13,7 +13,7 @@
 ### Used to Craft
 
 The sewing machine can be used to craft alternative versions of a set.   
-Which alternatives are available to bre crafted depend on the set and are listed on the set's page.
+Which alternatives are available to be crafted depend on the set and are listed on the set's page.
 
 To craft an alternative version of a set, stand close to the sewing machine and have the set's items in your inventory.  
 
