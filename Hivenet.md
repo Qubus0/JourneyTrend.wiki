@@ -1,15 +1,16 @@
-# Hivenet
+# HiveNet
  | ![Hivenet](images/Hivenet.png) |
   |:------------------------------:| 
  |    `Made by Sam Holt` <br>     |
 
 ## Set
- | Name               |                                                                                       | Tooltip                             |
-  |--------------------|:-------------------------------------------------------------------------------------:|-------------------------------------| 
- | HiveNet Headset    | ![HivenetHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Hivenet/HivenetHead.png) | Listen to the Queen <br>            |
- | HiveNet Chestplate | ![HivenetBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Hivenet/HivenetBody.png) | Not as Protective as it Looks. <br> |
- | HiveNet Leggings   | ![HivenetLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Hivenet/HivenetLegs.png) | Complete with 2 bytes of ram. <br>  |
- | Hivenet Bag        |  ![HivenetBag](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Hivenet/HivenetBag.png)  |                                     |
+ | Name                  |                                                                                         | Tooltip                             |
+  |-----------------------|:---------------------------------------------------------------------------------------:|-------------------------------------| 
+ | HiveNet Headset       |  ![HivenetHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Hivenet/HivenetHead.png)  | Listen to the Queen <br>            |
+ | HiveNet Chestplate    |  ![HivenetBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Hivenet/HivenetBody.png)  | Not as Protective as it Looks. <br> |
+ | HiveNet Leggings      |  ![HivenetLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Hivenet/HivenetLegs.png)  | Complete with 2 bytes of ram. <br>  |
+ | HiveNet Digital Wings | ![HivenetWings](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Hivenet/HivenetWings.png) | Complete with 2 bytes of ram. <br>  |
+ | HiveNet Bag           |   ![HivenetBag](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Hivenet/HivenetBag.png)   | Cloud-based Engineering.            |
 
 ### Obtaining
 #### Crafting

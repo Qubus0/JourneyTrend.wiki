@@ -4,12 +4,13 @@
  |           `Made by Invalid` <br>           |
 
 ## Set
- | Name                       |                                                                                                         | Tooltip |
-  |----------------------------|:-------------------------------------------------------------------------------------------------------:|---------| 
- | Nine-Tailed Fox Ears       | ![NineTailedFoxHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/NineTailedFox/NineTailedFoxHead.png) |         |
- | Nine-Tailed Fox Chestplate | ![NineTailedFoxBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/NineTailedFox/NineTailedFoxBody.png) |         |
- | Nine-Tailed Fox Leggings   | ![NineTailedFoxLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/NineTailedFox/NineTailedFoxLegs.png) |         |
- | Nine-Tailed Fox Bag        |  ![NineTailedFoxBag](/Qubus0/JourneyTrend/blob/master/Items/Vanity/NineTailedFox/NineTailedFoxBag.png)  |         |
+ | Name                       |                                                                                                         | Tooltip                                                          |
+ |----------------------------|:-------------------------------------------------------------------------------------------------------:|------------------------------------------------------------------| 
+ | Nine-Tailed Fox Ears       | ![NineTailedFoxHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/NineTailedFox/NineTailedFoxHead.png) |                                                                  |
+ | Nine-Tailed Fox Chestplate | ![NineTailedFoxBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/NineTailedFox/NineTailedFoxBody.png) |                                                                  |
+ | Nine-Tailed Fox Leggings   | ![NineTailedFoxLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/NineTailedFox/NineTailedFoxLegs.png) |                                                                  |
+ | Nine-Tailed Fox Tails      | ![NineTailedFoxWings](/Qubus0/JourneyTrend/blob/master/Items/Vanity/NineTailedFox/NineTailedFoxAcc.png) | Why does the inventory sprite only show 7 tails? Is this a scam? |
+ | Nine-Tailed Fox Bag        |  ![NineTailedFoxBag](/Qubus0/JourneyTrend/blob/master/Items/Vanity/NineTailedFox/NineTailedFoxBag.png)  |                                                                  |
 
 ### Obtaining
 #### Bought

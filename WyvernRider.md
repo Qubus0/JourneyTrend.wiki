@@ -4,12 +4,13 @@
  |         `Made by manzXja` <br>         |
 
 ## Set
- | Name               |                                                                                                   | Tooltip                                          |
-  |--------------------|:-------------------------------------------------------------------------------------------------:|--------------------------------------------------| 
- | Wyvern Rider Hat   | ![WyvernRiderHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/WyvernRider/WyvernRiderHead.png) | It doesn't allow you to ride wyverns, sorry <br> |
- | Wyvern Rider Shirt | ![WyvernRiderBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/WyvernRider/WyvernRiderBody.png) | It doesn't allow you to ride wyverns, sorry <br> |
- | Wyvern Rider Pants | ![WyvernRiderLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/WyvernRider/WyvernRiderLegs.png) | It doesn't allow you to ride wyverns, sorry <br> |
- | Wyvern Rider Bag   |  ![WyvernRiderBag](/Qubus0/JourneyTrend/blob/master/Items/Vanity/WyvernRider/WyvernRiderBag.png)  | Bag sprite by PeanutSte <br>                     |
+ | Name               |                                                                                                    | Tooltip                                          |
+  |--------------------|:--------------------------------------------------------------------------------------------------:|--------------------------------------------------| 
+ | Wyvern Rider Hat   | ![WyvernRiderHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/WyvernRider/WyvernRiderHead.png)  | It doesn't allow you to ride wyverns, sorry <br> |
+ | Wyvern Rider Shirt | ![WyvernRiderBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/WyvernRider/WyvernRiderBody.png)  | It doesn't allow you to ride wyverns, sorry <br> |
+ | Wyvern Rider Pants | ![WyvernRiderLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/WyvernRider/WyvernRiderLegs.png)  | It doesn't allow you to ride wyverns, sorry <br> |
+ | Wyvern Rider Tail | ![WyvernRiderWings](/Qubus0/JourneyTrend/blob/master/Items/Vanity/WyvernRider/WyvernRiderWings.png) | It doesn't allow you to ride wyverns, sorry <br> |
+ | Wyvern Rider Bag   |  ![WyvernRiderBag](/Qubus0/JourneyTrend/blob/master/Items/Vanity/WyvernRider/WyvernRiderBag.png)   | Bag sprite by PeanutSte <br>                     |
 
 ### Obtaining
 #### Crafting
