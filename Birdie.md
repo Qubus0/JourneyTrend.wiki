@@ -13,11 +13,11 @@
 
 ### Obtaining
 #### Bought
- |                                        Part                                        |                                                          NPC                                                           | Price                           |
-  |:----------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------------------------:|---------------------------------| 
- | ![BirdieHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Birdie/BirdieHead.png) | ![Clothier](https://terraria.wiki.gg/images/d/d2/Clothier.png) <br> [Clothier](https://terraria.wiki.gg/wiki/Clothier) | 5![Gold](images/coins/gold.png) |
- | ![BirdieBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Birdie/BirdieBody.png) | ![Clothier](https://terraria.wiki.gg/images/d/d2/Clothier.png) <br> [Clothier](https://terraria.wiki.gg/wiki/Clothier) | 5![Gold](images/coins/gold.png) |
- | ![BirdieLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Birdie/BirdieLegs.png) | ![Clothier](https://terraria.wiki.gg/images/d/d2/Clothier.png) <br> [Clothier](https://terraria.wiki.gg/wiki/Clothier) | 5![Gold](images/coins/gold.png) |
+ |                                        Part                                        |                                                      NPC                                                       | Price                           |
+  |:----------------------------------------------------------------------------------:|:--------------------------------------------------------------------------------------------------------------:|---------------------------------| 
+ | ![BirdieHead](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Birdie/BirdieHead.png) | ![Golfer](https://terraria.wiki.gg/images/1/1a/Golfer.png) <br> [Golfer](https://terraria.wiki.gg/wiki/Golfer) | 5![Gold](images/coins/gold.png) |
+ | ![BirdieBody](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Birdie/BirdieBody.png) | ![Golfer](https://terraria.wiki.gg/images/1/1a/Golfer.png) <br> [Golfer](https://terraria.wiki.gg/wiki/Golfer) | 5![Gold](images/coins/gold.png) |
+ | ![BirdieLegs](/Qubus0/JourneyTrend/blob/master/Items/Vanity/Birdie/BirdieLegs.png) | ![Golfer](https://terraria.wiki.gg/images/1/1a/Golfer.png) <br> [Golfer](https://terraria.wiki.gg/wiki/Golfer) | 5![Gold](images/coins/gold.png) |
 
 ---
  | [Previous (Arcaneexosuit)](/Qubus0/JourneyTrend/wiki/Arcaneexosuit) | [Next (Bounty)](/Qubus0/JourneyTrend/wiki/Bounty) |
